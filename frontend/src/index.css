@@ -1,0 +1,41 @@
+/* Tailwind v4: uma única linha importa tudo (base, componentes e utilitários). */
+@import "tailwindcss";
+
+/*
+  Direção visual: "cozinha de casa" — papel creme, tinta marrom-escura, terracota e verde-oliva.
+  Títulos em fonte com serifa (calor de livro de receitas); texto corrido sem serifa (legibilidade).
+  Registrado em docs/design.md. As cores viram classes: bg-creme, text-tinta, bg-tomate, etc.
+*/
+@theme {
+  --color-creme: #fbf6ee;
+  --color-papel: #fffdf9;
+  --color-linha: #e8dccb;
+  --color-tinta: #2b211b;
+  --color-suave: #6b5b4e;
+  --color-tomate: #b4400f;
+  --color-tomate-escuro: #8f3209;
+  --color-oliva: #4a5a2a;
+  --color-oliva-claro: #e8eed6;
+  --color-mel: #f2b43c;
+  --color-erro: #a3201a;
+  --color-erro-claro: #fbe9e7;
+
+  --font-titulo: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-creme);
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-titulo);
+  }
+  /* Foco visível para quem navega pelo teclado */
+  :focus-visible {
+    outline: 3px solid var(--color-mel);
+    outline-offset: 2px;
+  }
+}

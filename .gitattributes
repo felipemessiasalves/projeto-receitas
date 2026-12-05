@@ -1,0 +1,5 @@
+# Normaliza fim de linha (Windows CRLF x Linux LF) para evitar diffs falsos entre a turma
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary

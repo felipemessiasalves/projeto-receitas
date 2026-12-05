@@ -1,0 +1,29 @@
+# Dependências e build
+node_modules/
+dist/
+dist-ssr/
+
+# Vercel (pasta local criada pela CLI)
+.vercel/
+
+# Variáveis de ambiente (nunca versionar chaves)
+.env
+.env.*
+!.env.example
+
+# Material de consulta de outro projeto (contém documentos de terceiros)
+estrutura_legado/
+
+# Configurações pessoais do Claude Code
+.claude/settings.local.json
+
+# Supabase CLI (arquivos locais)
+supabase/.temp/
+supabase/.branches/
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
